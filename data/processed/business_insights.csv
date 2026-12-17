@@ -1,0 +1,9 @@
+Area,Finding,Business_Implication
+Sales,Gross item sales reached R$13.59 million.,Monitor monthly sales trends to understand business growth.
+Customers,Repeat customer rate was approximately 3.12%.,Customer retention and repeat-purchase campaigns may be useful.
+Customer Segmentation,At Risk customers contributed approximately 21.62% of gross item sales.,Prioritize investigating retention opportunities among high-value at-risk customers.
+Products,Health and Beauty was the leading category by gross item sales.,Monitor category demand and product-level performance.
+Sellers,The top 10% of sellers contributed approximately 67.49% of gross item sales.,Monitor seller concentration and reduce dependency risks.
+Payments,Credit cards contributed approximately 78.34% of payment value.,Credit card payment experience is important to monitor.
+Delivery,Average delivery time was 12.56 days.,Monitor delivery performance and investigate regional delays.
+Logistics,Freight cost and delivery time had a weak positive correlation of 0.167.,"Investigate freight, distance and delivery operations together."
